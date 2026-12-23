@@ -10,7 +10,7 @@
 
 AI Engineer working across generative AI: agents, RAG, evals and voice AI, plus classic ML and computer vision.
 
-- **Currently** — building HOB Oficina, the multi-tenant system auto mechanic shops run on, with agents that change real data only after a server-side confirmation. Sole engineer.
+- **Currently** — building HOB Oficina, a multi-tenant management system for auto mechanic shops, grown out of the one a real shop runs on every day. Its agents change real data only after a server-side confirmation. Sole engineer.
 - **Previously** — ML / AI Engineer at VOA Health: clinical ASR benchmarking and LLM-as-Judge evaluation.
 - **Open to** — AI Engineer roles, remote.
 
